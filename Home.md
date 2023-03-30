@@ -7,7 +7,9 @@ Razviti web aplikaciju za prodaju proizvoda iz odabranog OPG-a. Aplikacija treba
 ### Tehnologije i jezici:
 
  - MERN Stack: MongoDB (db) + Express + React + Node.js (server)
+
  ![](https://static.javatpoint.com/blog/images/mern-stack.png)
+
  - code editor: Visual Studio
  - API: Postaman
  - to store image: cloudinary
